@@ -449,7 +449,7 @@
 
     /* SECTIONS & HEADINGS */
     .sec {
-      padding: 2.2rem 1.35rem;
+      padding: 2.1rem 1.35rem;
       text-align: center;
     }
 
@@ -527,54 +527,7 @@
       color: #fff;
     }
 
-    /* FAMILIES CARD */
-    .union-card {
-      background: var(--ivory-card);
-      border: 1px solid var(--gold-border);
-      border-radius: 24px;
-      padding: 1.85rem 1.35rem;
-      box-shadow: 0 10px 28px rgba(36, 27, 21, 0.05);
-      position: relative;
-    }
-
-    .union-name {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.85rem;
-      font-weight: 700;
-      color: var(--emerald);
-    }
-
-    .union-lineage {
-      font-size: 0.88rem;
-      color: var(--ink-soft);
-      line-height: 1.55;
-      margin-top: 0.25rem;
-    }
-
-    .union-lineage strong {
-      color: var(--ink);
-      font-weight: 600;
-    }
-
-    .ornament-sep {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      margin: 1.2rem auto;
-      color: var(--gold);
-      font-size: 0.9rem;
-    }
-
-    .ornament-sep::before,
-    .ornament-sep::after {
-      content: "";
-      height: 1px;
-      width: 52px;
-      background: var(--gold-border);
-    }
-
-    /* ITINERARY CARDS */
+    /* MUHURTAM CARD */
     .itinerary-list {
       display: flex;
       flex-direction: column;
@@ -599,11 +552,8 @@
       top: 0;
       bottom: 0;
       width: 6px;
+      background: #9c3d2b;
     }
-
-    .fn-mehendi::before { background: #2d6a4f; }
-    .fn-haldi::before { background: #e09f1f; }
-    .fn-wedding::before { background: #9c3d2b; }
 
     .fn-top {
       display: flex;
@@ -627,11 +577,9 @@
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
+      background: #faebe8;
+      color: #9c3d2b;
     }
-
-    .fn-mehendi .fn-icon { background: #e6f2ec; color: #2d6a4f; }
-    .fn-haldi .fn-icon { background: #fef5df; color: #b87d0e; }
-    .fn-wedding .fn-icon { background: #faebe8; color: #9c3d2b; }
 
     .fn-title {
       font-family: 'Cormorant Garamond', serif;
@@ -650,6 +598,8 @@
       padding: 0.34rem 0.72rem;
       border-radius: 999px;
       white-space: nowrap;
+      background: #faebe8;
+      color: #7a2819;
     }
 
     .swatch {
@@ -658,10 +608,6 @@
       border-radius: 50%;
       border: 1px solid rgba(0, 0, 0, 0.15);
     }
-
-    .pill-green { background: #e6f2ec; color: #1b4332; }
-    .pill-yellow { background: #fef5df; color: #8c5d08; }
-    .pill-festive { background: #faebe8; color: #7a2819; }
 
     .fn-details {
       display: grid;
@@ -680,26 +626,6 @@
     .fn-row strong {
       color: var(--ink);
       font-weight: 600;
-    }
-
-    .inline-pin {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      margin-top: 0.35rem;
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--emerald);
-      background: #e6f2ec;
-      padding: 0.34rem 0.75rem;
-      border-radius: 999px;
-      text-decoration: none;
-      width: fit-content;
-    }
-
-    .inline-pin-haldi {
-      color: #8c5d08;
-      background: #fef5df;
     }
 
     /* VENUE CARD */
@@ -774,73 +700,6 @@
       cursor: pointer;
     }
 
-    /* WISHES / BLESSINGS BOARD */
-    .wish-box {
-      background: var(--ivory-card);
-      border: 1px solid var(--gold-border);
-      border-radius: 22px;
-      padding: 1.4rem 1.2rem;
-      text-align: left;
-    }
-
-    .wish-form {
-      display: flex;
-      flex-direction: column;
-      gap: 0.65rem;
-      margin-bottom: 1.15rem;
-    }
-
-    .wish-input {
-      width: 100%;
-      padding: 0.72rem 0.95rem;
-      border: 1px solid #dfd3c3;
-      border-radius: 12px;
-      font-family: inherit;
-      font-size: 0.86rem;
-      background: var(--ivory);
-      color: var(--ink);
-    }
-
-    .wish-input:focus {
-      outline: none;
-      border-color: var(--emerald);
-    }
-
-    .wish-submit {
-      background: var(--emerald);
-      color: #fff;
-      border: none;
-      padding: 0.78rem;
-      border-radius: 12px;
-      font-weight: 600;
-      font-size: 0.86rem;
-      cursor: pointer;
-    }
-
-    .wish-feed {
-      display: flex;
-      flex-direction: column;
-      gap: 0.65rem;
-      max-height: 220px;
-      overflow-y: auto;
-    }
-
-    .wish-item {
-      background: var(--ivory);
-      border-left: 3px solid var(--gold);
-      padding: 0.75rem 0.9rem;
-      border-radius: 0 12px 12px 0;
-      font-size: 0.84rem;
-      line-height: 1.45;
-    }
-
-    .wish-author {
-      font-weight: 700;
-      color: var(--emerald);
-      font-size: 0.78rem;
-      margin-bottom: 2px;
-    }
-
     /* FOOTER */
     .footer {
       background: var(--emerald-deep);
@@ -849,6 +708,7 @@
       padding: 2.6rem 1.5rem 4.2rem;
       border-top-left-radius: 32px;
       border-top-right-radius: 32px;
+      margin-top: 0.75rem;
     }
 
     .footer-quote {
@@ -928,13 +788,13 @@
       </div>
 
       <p class="hero-invite-copy">
-        Cordially invite you to grace their wedding celebrations with your presence and blessings
+        Cordially invite you to grace our wedding celebrations with your presence and blessings
       </p>
       <div class="date-ribbon">Friday, 18th December 2026</div>
 
       <!-- Animated Scroll Cue -->
-      <button type="button" class="scroll-cue" id="scroll-cue" aria-label="Scroll down to view wedding events">
-        <span class="scroll-cue-text">Scroll for Events &amp; Venue</span>
+      <button type="button" class="scroll-cue" id="scroll-cue" aria-label="Scroll down for more">
+        <span class="scroll-cue-text">Scroll for more</span>
         <span class="scroll-chevrons" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <polyline points="6 9 12 15 18 9"></polyline>
@@ -948,7 +808,7 @@
 
     <!-- COUNTDOWN & SAVE THE DATE -->
     <section class="sec" id="details-start">
-      <p class="sec-eyebrow">Counting Down To The Pheras</p>
+      <p class="sec-eyebrow">Countdown to the D Day</p>
       <h2 class="sec-heading">Save The Date</h2>
 
       <div class="countdown-row" id="countdown-row">
@@ -963,88 +823,9 @@
       </button>
     </section>
 
-    <!-- THE COUPLE & FAMILIES -->
+    <!-- MUHURTAM -->
     <section class="sec" style="padding-top: 0.4rem;">
-      <p class="sec-eyebrow">With Blessings Of</p>
-      <h2 class="sec-heading">The Couple</h2>
-
-      <div class="union-card">
-        <div>
-          <div class="union-name">Nikhil Manudhane</div>
-          <p class="union-lineage">
-            Son of<br>
-            <strong>Nitin Manudhane</strong> &amp; <strong>Maya Manudhane</strong>
-          </p>
-        </div>
-
-        <div class="ornament-sep">✦</div>
-
-        <div>
-          <div class="union-name">Neeta Shasannavar</div>
-          <p class="union-lineage">
-            Daughter of<br>
-            <strong>Lokanna Shasannavar</strong> &amp; <strong>Shanta Shasannavar</strong>
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- WEDDING ITINERARY -->
-    <section class="sec" id="events-section">
-      <p class="sec-eyebrow">Three Days Of Joy</p>
-      <h2 class="sec-heading">Wedding Functions</h2>
-
       <div class="itinerary-list">
-
-        <!-- 1. Mehendi -->
-        <article class="fn-card fn-mehendi">
-          <div class="fn-top">
-            <div class="fn-title-wrap">
-              <div class="fn-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 2C7 7 5 11 5 15a7 7 0 0 0 14 0c0-4-2-8-7-13z"/>
-                  <path d="M12 9v9M9 13l3 3 3-3"/>
-                </svg>
-              </div>
-              <h3 class="fn-title">Mehendi</h3>
-            </div>
-            <span class="attire-pill pill-green">
-              <span class="swatch" style="background:#2d6a4f;"></span> Wear Green
-            </span>
-          </div>
-          <div class="fn-details">
-            <div class="fn-row"><span>🗓️</span><span><strong>Wednesday, 16 Dec 2026</strong></span></div>
-            <div class="fn-row"><span>🕕</span><span><strong>6:30 PM</strong> onwards</span></div>
-            <div class="fn-row"><span>🏡</span><span><strong>Residence: Fortuna White Wings, Bengaluru</strong></span></div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Fortuna+White+Wings%2C+Bengaluru%2C+Karnataka" target="_top" class="inline-pin">📍 View Residence Pin</a>
-          </div>
-        </article>
-
-        <!-- 2. Haldi -->
-        <article class="fn-card fn-haldi">
-          <div class="fn-top">
-            <div class="fn-title-wrap">
-              <div class="fn-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="12" cy="12" r="4"/>
-                  <path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"/>
-                </svg>
-              </div>
-              <h3 class="fn-title">Haldi</h3>
-            </div>
-            <span class="attire-pill pill-yellow">
-              <span class="swatch" style="background:#e09f1f;"></span> Wear Yellow
-            </span>
-          </div>
-          <div class="fn-details">
-            <div class="fn-row"><span>🗓️</span><span><strong>Thursday, 17 Dec 2026</strong></span></div>
-            <div class="fn-row"><span>🕑</span><span><strong>2:00 PM</strong> onwards</span></div>
-            <div class="fn-row"><span>🏡</span><span><strong>Residence: Fortuna White Wings, Bengaluru</strong></span></div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Fortuna+White+Wings%2C+Bengaluru%2C+Karnataka" target="_top" class="inline-pin inline-pin-haldi">📍 View Residence Pin</a>
-          </div>
-        </article>
-
-        <!-- 3. Baraat & Pheras -->
         <article class="fn-card fn-wedding">
           <div class="fn-top">
             <div class="fn-title-wrap">
@@ -1054,9 +835,9 @@
                   <path d="M6 20h12M8 17h8"/>
                 </svg>
               </div>
-              <h3 class="fn-title">Baraat &amp; Pheras</h3>
+              <h3 class="fn-title">Muhurtam</h3>
             </div>
-            <span class="attire-pill pill-festive">
+            <span class="attire-pill">
               <span class="swatch" style="background: linear-gradient(135deg, #9c3d2b, #e3be76);"></span> Red &amp; Gold
             </span>
           </div>
@@ -1067,13 +848,12 @@
             <div class="fn-row"><span>🌿</span><span><strong>Backyard by Farmhouse Collective</strong></span></div>
           </div>
         </article>
-
       </div>
     </section>
 
     <!-- VENUE & NAVIGATION -->
     <section class="sec" style="padding-top: 0.4rem;">
-      <p class="sec-eyebrow">Destination</p>
+      <p class="sec-eyebrow">See you at</p>
       <h2 class="sec-heading">Wedding Venue</h2>
 
       <div class="venue-box">
@@ -1093,27 +873,6 @@
           <button type="button" class="btn-secondary" id="copy-addr">
             Copy
           </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- BLESSINGS & WISHES -->
-    <section class="sec">
-      <p class="sec-eyebrow">Leave A Note</p>
-      <h2 class="sec-heading">Blessings &amp; Wishes</h2>
-
-      <div class="wish-box">
-        <form class="wish-form" id="wish-form">
-          <input type="text" class="wish-input" id="wish-name" placeholder="Your Name" required maxlength="40" />
-          <input type="text" class="wish-input" id="wish-msg" placeholder="Write a blessing for Nikhil & Neeta..." required maxlength="160" />
-          <button type="submit" class="wish-submit">Send Blessing ✨</button>
-        </form>
-
-        <div class="wish-feed" id="wish-feed">
-          <div class="wish-item">
-            <div class="wish-author">Manudhane &amp; Shasannavar Families</div>
-            We eagerly await celebrating this joyful milestone with all of you!
-          </div>
         </div>
       </div>
     </section>
@@ -1268,7 +1027,7 @@
         'BEGIN:VEVENT',
         'DTSTART:20261218T024100Z',
         'DTEND:20261218T083000Z',
-        'SUMMARY:Nikhil & Neeta Wedding (Shubh Pheras)',
+        'SUMMARY:Nikhil & Neeta Wedding (Muhurtam)',
         'DESCRIPTION:Shubh Pheras at 8:11 AM followed by Baraat at 8:30 AM.',
         'LOCATION:Backyard by Farmhouse Collective, Nimbekaipura, Karnataka 560049',
         'END:VEVENT',
@@ -1297,32 +1056,6 @@
       } catch (e) {
         copyBtn.textContent = 'Copied';
       }
-    });
-
-    // Blessings Wish Wall
-    const wishForm = document.getElementById('wish-form');
-    const wishFeed = document.getElementById('wish-feed');
-    wishForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const nameEl = document.getElementById('wish-name');
-      const msgEl = document.getElementById('wish-msg');
-      const name = nameEl.value.trim();
-      const msg = msgEl.value.trim();
-      if (!name || !msg) return;
-
-      const item = document.createElement('div');
-      item.className = 'wish-item';
-      const author = document.createElement('div');
-      author.className = 'wish-author';
-      author.textContent = name;
-      const body = document.createElement('div');
-      body.textContent = msg;
-      item.appendChild(author);
-      item.appendChild(body);
-      wishFeed.prepend(item);
-
-      nameEl.value = '';
-      msgEl.value = '';
     });
 
     // WhatsApp Share Button
